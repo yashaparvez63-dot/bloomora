@@ -1,5 +1,4 @@
 // ORDER BUTTON FUNCTION
-
 document.querySelectorAll(".order-btn").forEach(function(button) {
 
     button.addEventListener("click", function() {
@@ -9,4 +8,9 @@ document.querySelectorAll(".order-btn").forEach(function(button) {
         alert(
             "Thank you for choosing " +
             itemName +
-            "! Please contact the shop to comp
+            "! Please contact the shop to complete your order."
+        );
+
+    });
+
+});
